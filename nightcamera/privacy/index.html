@@ -30,7 +30,7 @@
 
     <article id="zh" lang="zh-CN" aria-labelledby="zh-title">
       <h1 id="zh-title">暗夜相机隐私政策</h1>
-      <p>首次发布于 2026 年 11 月 30 日。本次更新于 2026 年 12 月 12 日生效，补充了使用分析说明。</p>
+      <p>首次发布于 2026 年 11 月 30 日。本次更新适用于 1.3.1 版及之后启用使用分析的版本。</p>
       <p>暗夜相机由郑健提供。拍照、录像和图库功能在设备上运行，无需注册账号。拍摄素材由你控制，暗夜相机不会将照片、视频或录音上传给开发者。</p>
 
       <h2>设备权限和用途</h2>
@@ -46,8 +46,10 @@
       <p>你可以在 iPhone 或 iPad 的「设置」中调整暗夜相机的权限。在 App 中可更改图库锁等选项。关闭权限会影响该权限对应的功能。</p>
 
       <h2>使用分析与故障排查</h2>
-      <p>从 1.2.4 版开始，暗夜相机使用 PostHog 了解功能使用情况和排查故障。App 将分析事件发送到 PostHog 在美国的接收服务（us.i.posthog.com）。服务商在接收请求时会收到 IP 地址等网络连接信息。</p>
+      <p>启用使用分析时，暗夜相机使用 PostHog 了解功能使用情况和排查故障。App 将分析事件发送到 PostHog 在美国的接收服务（us.i.posthog.com）。服务商在接收请求时会收到 IP 地址等网络连接信息。</p>
       <p>事件包含安装标识、会话和事件标识、事件时间、应用与分析组件版本、功能操作和错误类别。举例来说，应用会记录进入拍摄的方式、所选模式、设置变更、权限状态、保存结果和图库操作。安装标识使来自同一次安装的多次操作可以关联起来。</p>
+      <p>Apple 处理 Pro 的一次性购买和恢复，App 在设备上核验权益。为了解哪些功能促成升级，分析事件也包括新旧安装及权益状态、受限功能、升级页来源和关闭方式、购买和恢复的结果，以及升级后的首次功能使用。设备会根据 Apple 已核验的新购交易将价格分为 9.99 美元、其他或未知三类。为分析这一价位的购买原因，购买成功、问卷和首次使用事件只附带这个分类。完成新购后，你可以自愿选择一项主要原因，或选择不回答。我们会记录问题是否显示、所选类别或跳过情况。回答不影响权益。分析事件不包含 Apple 账户、交易编号、原始金额、币种字段、商店地区、支付方式或自由输入的文字。</p>
+      <p>你可随时在 App「设置」的「隐私」中关闭「分享使用分析数据」，停止记录新的分析事件并清除本机待处理的购买归因和问卷。关闭前已记录的事件仍可能送达。</p>
       <p>分析事件不含照片、视频、录音、拍摄位置、文件路径、相册名称、分享对象或原始错误文本。App 已关闭 PostHog 会话回放和基于 IP 地址的地理位置推断。手表取景画面不经过这项分析服务。</p>
       <p>分析事件按项目适用的服务方案和<a href="https://posthog.com/docs/data/events-retention">事件保留设置</a>保存。删除设备上的照片或卸载 App 不会删除已发送的事件。你可以通过下方邮箱查询适用期限，或申请查阅、更正、删除相关数据。应用没有将你的邮箱与安装标识绑定，仅凭邮箱可能无法定位相关事件。请勿发送私人影像或密码。</p>
 
@@ -62,7 +64,7 @@
 
     <article id="en" lang="en" aria-labelledby="en-title">
       <h1 id="en-title">NightCamera Privacy Policy</h1>
-      <p>First published November 30, 2026. This update takes effect December 12, 2026, and explains usage analytics.</p>
+      <p>First published November 30, 2026. This update applies to version 1.3.1 and later versions with usage analytics enabled.</p>
       <p>NightCamera is provided by Jian Zheng. Capture and gallery features run on your device and require no account. You control your captures. NightCamera does not upload your photos, videos or recordings to the developer.</p>
 
       <h2>Device permissions and their uses</h2>
@@ -78,8 +80,10 @@
       <p>Manage NightCamera permissions in iPhone or iPad Settings and gallery lock options in the app. Turning off a permission affects the feature that uses it.</p>
 
       <h2>Usage analytics and troubleshooting</h2>
-      <p>Starting with version 1.2.4, Night Camera uses PostHog to understand how features are used and to investigate errors. The app sends analytics events to PostHog's US endpoint (us.i.posthog.com). The provider receives connection information such as your IP address when handling a request.</p>
+      <p>When usage analytics is enabled, Night Camera uses PostHog to understand how features are used and to investigate errors. The app sends analytics events to PostHog's US endpoint (us.i.posthog.com). The provider receives connection information such as your IP address when handling a request.</p>
       <p>Events include an installation identifier, session and event identifiers, timestamps, app and analytics library versions, feature interactions and error categories. Examples include how you open the camera, the mode you choose, settings changes, permission status, save results and gallery actions. The installation identifier allows events from the same installation to be grouped together.</p>
+      <p>Apple processes one-time Pro purchases and restores. The app verifies access on your device. To understand upgrades, analytics also includes installation and entitlement status, restricted features, how you opened and closed the upgrade screen, purchase and restore outcomes, and first feature use after upgrading. Your device classifies the price of a verified new transaction as USD 9.99, other or unknown. To help us understand purchases at that price, only this category accompanies purchase success, survey and first-use events. After a new purchase you may choose one main reason or skip the question. We record whether the question appeared, the selected category or a skip. Your response has no effect on access. Analytics excludes Apple account details, transaction IDs, raw amounts, currency fields, storefront regions, payment methods and free text.</p>
+      <p>Turn off Share usage analytics under Privacy in the app’s Settings to stop collecting new events and clear pending purchase attribution and survey state on this device. Events recorded before that change may still arrive.</p>
       <p>Analytics events exclude photos, videos, audio, capture locations, file paths, album names, share destinations and raw error messages. The app disables PostHog session replay and IP-based location enrichment. Watch previews do not pass through the analytics service.</p>
       <p>The project's service plan and <a href="https://posthog.com/docs/data/events-retention">event retention settings</a> determine how long analytics events are kept. Deleting photos from your device or uninstalling the app does not delete events already sent. Email the contact below to ask about retention or request access, correction or deletion. The app does not link your email address to your installation identifier, so an email address alone may be insufficient to locate your events. Please leave private media and passwords out of your message.</p>
 
