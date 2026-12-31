@@ -30,7 +30,7 @@
 
     <article id="zh" lang="zh-CN" aria-labelledby="zh-title">
       <h1 id="zh-title">暗夜相机隐私政策</h1>
-      <p>首次发布于 2026 年 11 月 30 日。本次更新适用于 1.3.1 版及之后启用使用分析的版本。</p>
+      <p>首次发布于 2026 年 11 月 30 日。本次更新适用于 1.3.5 版及之后启用使用分析的版本，于 2026 年 12 月 31 日生效。</p>
       <p>暗夜相机由郑健提供。拍照、录像和图库功能在设备上运行，无需注册账号。拍摄素材由你控制，暗夜相机不会将照片、视频或录音上传给开发者。</p>
 
       <h2>设备权限和用途</h2>
@@ -53,6 +53,11 @@
       <p>分析事件不含照片、视频、录音、拍摄位置、文件路径、相册名称、分享对象或原始错误文本。App 已关闭 PostHog 会话回放和基于 IP 地址的地理位置推断。手表取景画面不经过这项分析服务。</p>
       <p>分析事件按项目适用的服务方案和<a href="https://posthog.com/docs/data/events-retention">事件保留设置</a>保存。删除设备上的照片或卸载 App 不会删除已发送的事件。你可以通过下方邮箱查询适用期限，或申请查阅、更正、删除相关数据。应用没有将你的邮箱与安装标识绑定，仅凭邮箱可能无法定位相关事件。请勿发送私人影像或密码。</p>
 
+      <h2>Apple Ads 广告效果和购买分析</h2>
+      <p>开启「分享使用分析数据」后，暗夜相机会在本机识别到首次打开、且验证为正式商店发行时，向 Apple 的 AdServices 服务发送 Apple 生成的临时令牌，以了解安装是否来自 Apple Ads。令牌仅短暂保留在内存。为处理网络中断或验签延迟，App 在本机暂存首次打开时间、入口、构建版本及重试进度，在首次打开后的 24 小时内最多发起三次查询。重装可能再次查询。</p>
+      <p>我们向美国的 PostHog 接收服务发送归因状态，区分 Apple 明确未匹配和结果未知。匹配有效时，还会发送广告系列编号和下载、重新下载或预订类别。我们用同一安装的匿名标识将这些信息与首次打开、功能入口、已验证的 Pro 首购或退款后重购、交易发生时间及价格档位关联，分析安装与付费转化。Apple 和 PostHog 处理请求时会收到 IP 地址等连接信息。</p>
+      <p>购买和应用验证可能先后完成。App 会在本机暂存购买入口、点击时间、待批准状态和购买前的交易历史分类。对待批准请求，App 会在本机核对 StoreKit 验真的交付更新或当前权益与同笔未完成交易，保存匹配的原始成交时间，重启后可用同一成交时间的有效权益补记。仅有恢复或有效权益不足以确认待批准交易。原请求仍待批准时，另一次结账的入口、点击时间和购买前历史分类仅暂存于内存。该次结账失败或取消时，原请求仍可用于核对之后的批准。每次进入结账会按实际入口记录点击。若再次结账返回原交易，购买与问卷沿用原入口。新的待批准请求或已核对且成交时间晚于重试点击的新购可以替代原请求。尚未解决的请求可能保留到完成核验、替代或关闭分析。普通购买的 24 小时匹配范围与广告查询的 24 小时重试范围均不代表购买意图的保存期限。为避免重复计数和重复询问，App 在本机保存处理过的购买时间、相关入口与价格档位、首次使用及可选问卷状态。购买前已验证的本人退款记录可帮助识别重购。恢复、零价领取及重购均排除在广告付费首购统计之外。</p>
+      <p>发送给 PostHog 的分析数据不含临时令牌、原始归因响应、广告关键词、广告点击或曝光时间、广告地区、Apple 账户、交易编号或付款资料。我们发送价格档位，其中一个档位表示 9.99 美元。其他档位表示其他已知正金额或价格未知。我们不另行发送原始金额或币种字段。沿用本政策的保留期限与隐私请求方式。可在「设置」的「隐私」中关闭「分享使用分析数据」。App 会停止记录新分析事件，取消待处理的广告查询，并清除本机的待处理归因、购买分析和问卷状态。此前已发出或入队的事件仍可能送达。关闭分析不影响购买和恢复。重新开启后可能沿用原匿名安装标识，App 可从 StoreKit 重新判断下一笔购买是否为重购。</p>
       <h2>商店查询和联系支持</h2>
       <p>App 会向 Apple 的商店服务查询暗夜相机的上架和更新信息。查询包含 App 的商店编号及商店地区。Apple 按其隐私政策处理访问请求。<a href="https://www.apple.com/cn/legal/privacy/">Apple 隐私政策</a></p>
       <p>如果你主动来信，开发者会使用你提供的邮箱和内容处理请求。相关信息保留至请求处理完成及必要的后续沟通结束。法律要求继续保存的，按适用规定处理。</p>
@@ -64,7 +69,7 @@
 
     <article id="en" lang="en" aria-labelledby="en-title">
       <h1 id="en-title">NightCamera Privacy Policy</h1>
-      <p>First published November 30, 2026. This update applies to version 1.3.1 and later versions with usage analytics enabled.</p>
+      <p>First published November 30, 2026. This update applies to version 1.3.5 and later versions with usage analytics enabled, effective December 31, 2026.</p>
       <p>NightCamera is provided by Jian Zheng. Capture and gallery features run on your device and require no account. You control your captures. NightCamera does not upload your photos, videos or recordings to the developer.</p>
 
       <h2>Device permissions and their uses</h2>
@@ -87,6 +92,11 @@
       <p>Analytics events exclude photos, videos, audio, capture locations, file paths, album names, share destinations and raw error messages. The app disables PostHog session replay and IP-based location enrichment. Watch previews do not pass through the analytics service.</p>
       <p>The project's service plan and <a href="https://posthog.com/docs/data/events-retention">event retention settings</a> determine how long analytics events are kept. Deleting photos from your device or uninstalling the app does not delete events already sent. Email the contact below to ask about retention or request access, correction or deletion. The app does not link your email address to your installation identifier, so an email address alone may be insufficient to locate your events. Please leave private media and passwords out of your message.</p>
 
+      <h2>Measuring Apple Ads performance and Pro purchases</h2>
+      <p>When Share usage analytics is on, Night Camera may request Apple Ads attribution for the first launch it detects on this installation after verifying App Store distribution. The app sends a temporary Apple-generated token to Apple’s AdServices endpoint. The token stays briefly in memory. To handle interruptions or delayed verification, the app stores the first launch time, entry point, build and retry progress on your device. It may start up to three lookups within 24 hours of first launch. Reinstalling may trigger another lookup.</p>
+      <p>We send attribution status to PostHog’s US endpoint. We distinguish an explicit unmatched response from an unknown result. For a valid match, we also send the campaign ID and conversion type, such as a download, redownload or pre-order. We use an anonymous installation identifier to link this information to first launch, feature entry points, verified first Pro purchases or repurchases after a refund, transaction times and price categories. This helps us measure installs and paid conversions. Apple and PostHog receive connection information such as your IP address when processing requests.</p>
+      <p>Purchase and app verification can finish at different times. The app temporarily stores the purchase entry point, tap time, approval status and a classification of prior purchase history on your device. For a pending approval, the app checks a verified StoreKit update or entitlement against the same unfinished transaction and saves its original purchase time locally. After a restart, it can use an entitlement with that same purchase time to record the delayed sale. A restoration or entitlement alone cannot confirm an approval. While a request awaits approval, the app holds the entry point, tap time and prior history category for a retry in memory. If that retry fails or is canceled, the original request remains available to match a later approval. We record each checkout tap with its own entry point. If a retry returns the original transaction, the purchase and survey retain the original entry point. A new pending request or a confirmed new purchase dated after the retry tap can replace the original request. An unresolved request may remain on your device until verification, replacement or analytics opt-out. The 24-hour matching window for ordinary purchases and the 24-hour ad lookup retry window do not set the retention period for a purchase attempt. To avoid duplicate counts and repeated questions, the app keeps the processed purchase time, relevant entry point, price category, first-use flags and optional survey status on your device. A verified prior refund of your own purchase can indicate a repurchase. We exclude restorations, free redemptions and repurchases from first paid conversions attributed to ads.</p>
+      <p>The analytics we send to PostHog exclude temporary tokens, raw attribution responses, ad keywords, ad click or impression times, campaign regions, Apple accounts, transaction IDs and payment details. We send a price category. One category identifies USD 9.99. The others indicate another known positive price or an unknown price. We do not send separate raw amount or currency fields. The retention and request procedures described in this policy apply. You can turn off Share usage analytics under Privacy in Settings. The app stops recording new analytics events, cancels pending ad lookups and clears pending local attribution, purchase analytics and survey state. Previously sent or queued events may still arrive. Purchases and restorations continue to work. If you turn analytics back on, the app may reuse the anonymous installation identifier and use StoreKit to determine whether your next purchase is a repurchase.</p>
       <h2>Store lookup and support</h2>
       <p>The app checks Apple's store service for NightCamera's listing and updates. The lookup includes the app's store identifier and storefront region. Apple handles the request under its own policy. <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></p>
       <p>If you email the developer, your email address and message are used to respond. The information is kept until the request and any necessary follow-up are finished, or for the period required by applicable law.</p>
